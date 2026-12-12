@@ -16,10 +16,10 @@
 
 ## About Me
 
-- 🎓 **3rd-year Software Engineering** undergraduate (Class of 2024 / K24) at **University of Science, VNU-HCM (VNU-HCMUS)**.
-- 💻 Focused on building reliable **full-stack web applications**, **cross-platform mobile apps**, and **AI-assisted features** with clean architecture and automated testing.
-- 🤝 Experienced collaborating in **team Git/PR workflows** — including code reviews, GitHub Actions CI, spec-driven development, and unit/integration testing.
-- 🚀 **Open to Software Engineering Internship opportunities** (Full-Stack, Backend, or Mobile).
+- **3rd-year Software Engineering** undergraduate (Class of 2024 / K24) at **University of Science, VNU-HCM (VNU-HCMUS)**.
+- Focused on building reliable **full-stack web applications**, **cross-platform mobile apps**, and **AI-assisted features** with clean architecture and automated testing.
+- Experienced collaborating in **team Git/PR workflows** — including code reviews, GitHub Actions CI, spec-driven development, and unit/integration testing.
+- **Open to Software Engineering Internship opportunities** (Full-Stack, Backend, or Mobile).
 
 ---
 
