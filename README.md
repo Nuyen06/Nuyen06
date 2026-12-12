@@ -33,6 +33,7 @@
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
       <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
     </td>
@@ -100,7 +101,16 @@
   - Built room lobby management (`RoomSessionManager`) supporting 6-character room codes and `Leader` / `Sweeper` / `Member` roles.
   - Configured `.env` secret isolation and Android Firebase Emulator networking, plus a multi-threaded Python Haversine GPS simulator (`Safe` / `Warning` / `Danger` separation alerts).
 
-### 4. [Numerical Linear System Solvers & Performance Benchmark](https://github.com/Nuyen06/TUDTK-PROJECT1) &nbsp; ![Public](https://img.shields.io/badge/Public-16A34A?style=flat-square)
+### 4. [xv6-riscv Operating System Labs](https://github.com/pdtLong2929/Xv6) &nbsp; ![Public](https://img.shields.io/badge/Public-16A34A?style=flat-square)
+> Kernel and user-space OS extensions built on MIT 6.1810 `xv6-riscv` (Operating Systems course project at VNU-HCMUS), covering Unix utilities, kernel system calls, and RISC-V Sv39 page tables.
+
+- **Architecture & Stack:** C, RISC-V (Sv39), MIT 6.1810 `xv6-riscv`, QEMU (`qemu-system-riscv64`), GNU Make.
+- **My Contributions (3 Lab Branches):**
+  - **Unix User Utilities** ([`24120106-Nguyen-lab1`](https://github.com/pdtLong2929/Xv6/tree/24120106-Nguyen-lab1)): Implemented `cp` (512-byte buffered `read`/`write` copy with stderr error handling) and recursive `tree` (`-d` directory-only and `-L <depth>` max-depth flags) in `user/cp.c` and `user/tree.c`.
+  - **`sysinfo` System Call** ([`project2/Nguyen`](https://github.com/pdtLong2929/Xv6/tree/project2/Nguyen)): Added `SYS_sysinfo` exposing free kernel memory (`count_freemem()` walking `kmem.freelist` under `kmem.lock`) and active process count (`count_nproc()` under `p->lock`), copied to user space via `argaddr`/`copyout` and verified with `sysinfotest`.
+  - **RISC-V Page Table Inspector** ([`project3/Nguyen`](https://github.com/pdtLong2929/Xv6/tree/project3/Nguyen)): Implemented recursive 3-level Sv39 page table walker `vmprint()` in `kernel/vm.c` printing valid (`PTE_V`) entries and physical addresses (`PTE2PA`), hooked into `kexec()` for the `init` process (PID 1).
+
+### 5. [Numerical Linear System Solvers & Performance Benchmark](https://github.com/Nuyen06/TUDTK-PROJECT1) &nbsp; ![Public](https://img.shields.io/badge/Public-16A34A?style=flat-square)
 > Pure-Python implementations of direct and iterative linear system solvers ($Ax = b$) paired with empirical $\mathcal{O}(n^3)$ scaling benchmarks and ill-conditioned stability analysis.
 
 - **Architecture & Stack:** Python (stdlib), NumPy, Matplotlib, Jupyter Notebook, LaTeX.
